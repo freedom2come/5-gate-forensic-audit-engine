@@ -1,4 +1,3 @@
-# 5-gate-forensic-audit-engine
 # 5-Gate Forensic Ledger Audit Engine
 
 **Sovereign, Zero-Retention Public Infrastructure Bringing California-Style Verification Gates to Summary Eviction Mills & Downstream Insurance Silos**
