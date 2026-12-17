@@ -8,6 +8,8 @@
 
 **Licenses:** Code & Rule Schemas: MPL 2.0 | Documentation, Visual Decoders & *The Paper Trail Mixtape*: CC BY 4.0
 
+**Links:** [LinkedIn](https://www.linkedin.com/in/devin-turner-042b3b456/) | [Mozilla Fellowship Drive Folder](https://drive.google.com/drive/folders/1--5YxUl2c7lCpCWmRR5kY96t59TSTuIE) | [5-Page Technical Specification](https://docs.google.com/document/d/1B7E8cgQ1YPaAFbZeGiI4iBZNNcRfEyTJrD1jlN5IZ_s/edit?usp=drivesdk&ouid=111146560331141042893) | [20-Page Working Paper](https://docs.google.com/document/d/1YlVXRUfNJFg7ErVim_BnSVueTejMYFt6HvccykX8Ej0/edit?usp=drivesdk&ouid=111146560331141042893)
+
 ## Why This Exists: The "Record-Zero" Phantom Eviction Problem
 
 Operating inside the oldest continuous English common-law court architecture in the United States, Virginia's General District Courts—statutorily designated as *"courts not of record"* (Va. Code § 16.1-69.5)—function as high-velocity summary **eviction mills**, processing pre-printed checkbox summonses without court reporters, verbatim transcripts, or front-end deed reconciliation.
@@ -28,6 +30,20 @@ This repository publishes the **deterministic rule blueprint and architectural s
 
   - **Stage 1 (Current — Validated Blueprint & Rapid Clinic Prototyping):** Deterministic 5+1 Gate rule logic, dual-carrier audit taxonomy, and no-code/AI workflow validation supported by the Apps Without Code alumni network.
   - **Stage 2 (2027–2028 Fellowship — Sovereign Local Open-Source Port):** Partnering with an open-source software engineer (funded via Mozilla's project budget and aligned with Mozilla.ai tooling) to port these validated rules off vendor-dependent cloud platforms into a self-hostable, local/on-device, zero-retention application (MPL 2.0).
+
+## How It Works (Offline, Local Workflow)
+
+The Stage 2 local release runs entirely on a clinic's or homeowner's own computer—with the Wi-Fi turned off, zero cloud uploads, and zero monthly vendor fees.
+
+1. **Drag and Drop:** A paralegal, navigator, or homeowner drags a scanned eviction summons, deed, or court packet into the local app window.
+2. **Local OCR Extraction:** Built-in open-source OCR (e.g., Tesseract / PaddleOCR) reads the scanned pages directly on the device's own processor. No API keys, no cloud servers, and no third-party data retention.
+3. **Deterministic 5-Gate Check:** The app evaluates the extracted text against open, plain-text YAML statutory rules (judicial signatures, title/lease jurisdiction, fee ledgers, and statutory prerequisites)—zero AI guessing or hallucination.
+4. **Actionable ADA Output:** Within seconds, the tool generates a red-flag defect summary and a **High-Contrast Title II ADA Visual Decoder** PDF showing which gates passed, which failed, and what is missing. When the app closes, sensitive housing, medical, and family records never leave the room.
+
+### The Blueprint-to-Software Handoff
+
+  - **Stage 1 (Validated Blueprint — Complete):** Proven intake flows (no-code prototypes), deterministic 5-Gate YAML rule schemas, 13 High-Contrast ADA Visual Decoder templates, and redacted empirical test packets.
+  - **Stage 2 (Local Open-Source Port — Fellowship Year 1):** Contracting an open-source engineer to package this validated blueprint into a free, downloadable, offline-capable desktop/localhost tool under MPL 2.0.
 
 ## Practitioner Rhythm -> Binary If/Then Logic -> Verified Artifact Index
 
